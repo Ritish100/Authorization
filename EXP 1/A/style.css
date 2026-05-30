@@ -1,0 +1,33 @@
+body{
+font-family: Arial;
+background:#0a41af;
+margin:0;
+padding:0;
+color:white;
+}
+
+header{
+background:#1e1e2f;
+color:rgb(44, 44, 92);
+padding:30px;
+text-align:center;
+}
+
+section{
+background:rgb(44, 44, 92);
+margin:20px;
+padding:20px;
+}
+
+h1{
+margin:0;
+font-size:45px;
+}
+
+h2{
+color:#9c1616;
+}
+
+ul{
+padding-left:20px;
+}

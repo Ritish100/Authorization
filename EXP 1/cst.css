@@ -1,0 +1,36 @@
+body{
+    font-family: Arial;
+    background: royalblue;
+    margin: 0;
+    padding: 0;
+    color:rgb(0, 0, 0);
+}
+
+header{
+    text-align: center;
+    background-color: rgba(9, 9, 49, 0.08);
+    color:rgb(0, 0, 0);
+    padding:20px;
+}
+
+section{
+    background-color: rgba(2, 21, 21, 0.544);
+    margin: 10px;
+    padding: 10px;
+}
+
+h1{
+    background-color: rgba(8, 3, 35, 0.675);
+    margin: 5px;
+    padding:5px
+}
+
+h2{
+    margin:5px
+}
+
+ul{
+    background-color: rgba(8, 3, 35, 0.675);
+}
+
+

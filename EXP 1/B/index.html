@@ -1,0 +1,30 @@
+<html>
+    <body align="center">
+        <h2 id="q"></h2>
+        <div id="a"></div>
+
+        <script>
+            let quiz=[
+                ["Capital of India?",["Delhi","Mumbai","Pune"],"Delhi"],
+                ["2+2?",["3","4","5"],"4"],
+                ["Capital of France?",["Paris","London","Berlin"],"Paris"]
+            ];
+
+            let i=0,s=0;
+            function show(){
+                q.innerHTML=quiz[i][0];
+                a.innerHTML="";
+                for(let x of quiz[i][1])
+                a.innerHTML+=`<button onclick="check('${x}')">${x}</button><br>`
+            }
+            function check(x){
+                if(x==quiz[i][2])s++;
+                i++;
+                if(i<3) show();
+                else a.innerHTML="Score: "+s+"/3"
+            }
+            show();
+        </script>
+
+    </body>
+</html>
